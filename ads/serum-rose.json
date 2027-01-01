@@ -1,0 +1,5 @@
+{
+  "product": {"type": "perfume", "liquid": "#e88a9a", "metal": "#d9d6d0", "emblem_color": "#e9e4de", "emblem": "flower"},
+  "palette": {"deep": "#150512", "shade": "#2a0c26", "mid": "#45183c", "haze": "#6a3a52", "edge": "#c96a78", "glow": "#f0919a", "core": "#ffc4bd", "water": "#12060f", "warm": "#ff9aa0", "rim": "#e6d4f0"},
+  "headline": ""
+}
