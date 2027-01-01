@@ -1,0 +1,6 @@
+out/
+__pycache__/
+*.blend1
+.venv/
+# client files stay out of git
+client/

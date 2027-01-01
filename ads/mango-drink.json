@@ -1,0 +1,5 @@
+{
+  "product": {"type": "drink_bottle", "liquid": "#d27a00", "liquid2": "#dd8a04", "cap": "#e8432a"},
+  "palette": {"deep": "#03150c", "shade": "#082a18", "mid": "#124528", "haze": "#4f5f2c", "edge": "#d08a24", "glow": "#f5a830", "core": "#ffd060", "water": "#04160e"},
+  "headline": "April to June, on ice."
+}
